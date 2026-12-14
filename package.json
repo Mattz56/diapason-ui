@@ -1,0 +1,43 @@
+{
+  "name": "diapason-ui",
+  "version": "1.0.0",
+  "description": "A non-invasive, question-first, cross-agent UI/UX design, divergence, polish, and audit skill for AI coding agents.",
+  "license": "MIT",
+  "author": "Mattz56",
+  "homepage": "https://github.com/Mattz56/diapason-ui#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Mattz56/diapason-ui.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Mattz56/diapason-ui/issues"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "bin": {
+    "diapason-ui": "./bin/install.mjs"
+  },
+  "scripts": {
+    "test": "node tests/run-tests.mjs",
+    "lint:example": "node skills/diapason-ui/scripts/token-lint.mjs examples/DESIGN.example.md",
+    "install:global": "node bin/install.mjs --global",
+    "install:project": "node bin/install.mjs --project"
+  },
+  "keywords": [
+    "agent-skills",
+    "ui-ux",
+    "design-system",
+    "design-md",
+    "frontend",
+    "polish",
+    "accessibility",
+    "gsap",
+    "threejs",
+    "claude-code",
+    "cursor",
+    "codex",
+    "antigravity"
+  ]
+}
